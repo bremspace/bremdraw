@@ -1,0 +1,14 @@
+# Rust build outputs
+/rust-engine/target/
+
+# Android / Gradle build outputs & generated NDK libs
+/android-app/.gradle/
+/android-app/build/
+/android-app/app/build/
+/android-app/app/src/main/jniLibs/
+/android-app/local.properties
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
